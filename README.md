@@ -15,7 +15,7 @@ platform :ios, '13.0'
 target 'YourApp' do
   use_frameworks!
   pod 'UNAD-Global', '2.9.25'
-  # Alternatives: pod 'UNAD-All', '2.9.24' or pod 'UNAD-Cn', '2.9.24'
+  # Alternatives: pod 'UNAD-All', '2.9.24' or pod 'UNAD-Cn', '2.9.25'
 end
 ```
 
